@@ -27,7 +27,7 @@ def end_html():
     body = (f'<div style="position:absolute;left:90px;right:90px;top:46%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:34px;text-align:center;color:#FFF3C9">'
             f'<div style="perspective:1400px;margin-bottom:10px"><div style="position:relative;width:400px;height:640px;transform:rotateY(-24deg) rotateX(3deg);transform-style:preserve-3d;box-shadow:30px 34px 50px rgba(0,0,0,.35)"><img src="{cover}" style="width:400px;height:640px;display:block;border-radius:4px 10px 10px 4px"><div style="position:absolute;left:0;top:0;bottom:0;width:26px;background:linear-gradient(90deg,rgba(0,0,0,.28),rgba(255,255,255,.18) 60%,rgba(0,0,0,.05));border-radius:4px 0 0 4px"></div></div></div>'
             '<div style="font-family:Lora,serif;font-weight:700;font-size:90px;line-height:1.08">Follow for the <span style="color:#F6C453">tricks that actually helped.</span></div>'
-            '<div style="font-family:Courgette,cursive;font-size:60px;color:#FDB5A8">Coming soon</div>'
+            '<div style="font-family:Courgette,cursive;font-size:60px;color:#FDB5A8">Now on Amazon</div>'
             '<div style="background:#F6C453;color:#3A2B47;border-radius:50px;padding:20px 50px;font-size:50px;font-weight:800;font-family:Nunito,sans-serif">The AI-Powered Mom</div></div>')
     return page(body, "#3A2B47")
 
